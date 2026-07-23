@@ -1,0 +1,74 @@
+[
+  {
+    "archivo": ".gitignore",
+    "tamano_bytes": 200
+  },
+  {
+    "archivo": "ESTRUCTURA_PROYECTO.md",
+    "tamano_bytes": 1960
+  },
+  {
+    "archivo": "datos/geoespaciales/Circuitos_final.gpkg",
+    "tamano_bytes": 1236992
+  },
+  {
+    "archivo": "datos/geoespaciales/limites_guayaquil/DP_Guayaquil.cpg",
+    "tamano_bytes": 5
+  },
+  {
+    "archivo": "datos/geoespaciales/limites_guayaquil/DP_Guayaquil.dbf",
+    "tamano_bytes": 23000
+  },
+  {
+    "archivo": "datos/geoespaciales/limites_guayaquil/DP_Guayaquil.prj",
+    "tamano_bytes": 409
+  },
+  {
+    "archivo": "datos/geoespaciales/limites_guayaquil/DP_Guayaquil.qmd",
+    "tamano_bytes": 2210
+  },
+  {
+    "archivo": "datos/geoespaciales/limites_guayaquil/DP_Guayaquil.shp",
+    "tamano_bytes": 648780
+  },
+  {
+    "archivo": "datos/geoespaciales/limites_guayaquil/DP_Guayaquil.shx",
+    "tamano_bytes": 180
+  },
+  {
+    "archivo": "datos/red_vial/red_vial_guasmo.graphml",
+    "tamano_bytes": 5705751
+  },
+  {
+    "archivo": "documentacion/Informe_MCPRP_Guasmo.pdf",
+    "tamano_bytes": 1023266
+  },
+  {
+    "archivo": "modelo/MCPRP_modelo.lp",
+    "tamano_bytes": 35155
+  },
+  {
+    "archivo": "notebooks/01_preparacion_datos_MCPRP_Guayaquil_2023.ipynb",
+    "tamano_bytes": 11405335
+  },
+  {
+    "archivo": "notebooks/02_modelo_MCPRP_10_hotspots_2_patrullas.ipynb",
+    "tamano_bytes": 380412
+  },
+  {
+    "archivo": "notebooks/03_modelo_MCPRP_18_hotspots_5_patrullas.ipynb",
+    "tamano_bytes": 569723
+  },
+  {
+    "archivo": "referencias/README.md",
+    "tamano_bytes": 446
+  },
+  {
+    "archivo": "referencias_locales/Keskin_et_al_2012_IMCPRP.pdf",
+    "tamano_bytes": 1406307
+  },
+  {
+    "archivo": "resultados/rutas_optimas_sobre_calles.gpkg",
+    "tamano_bytes": 229376
+  }
+]
