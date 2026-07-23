@@ -1,0 +1,1 @@
+Ejecuta en esta carpeta:\n\nC:\\Users\\Lenovo\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\python.exe -m streamlit run app.py\n\nPara detener el dashboard presiona Ctrl + C en la terminal.\n
